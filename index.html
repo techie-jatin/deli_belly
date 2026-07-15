@@ -603,32 +603,67 @@
 </section>
 </main>
 <!-- Footer Component from JSON -->
-<footer class="bg-clove-brown dark:bg-surface-container-lowest w-full py-12 px-margin-mobile md:px-margin-desktop flat text-on-primary dark:text-on-surface fade-up-element mt-auto">
-<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter items-center">
-<div class="text-headline-md font-display-lg text-parchment font-extrabold"><img alt="Mascot" class="h-16 w-auto object-contain bg-parchment/80 rounded-full p-1"  oncontextmenu="return false;" ondragstart="return false;" style="user-select: none; -webkit-user-drag: none; pointer-events: none;" src="assets/lv_0_20260716003959.gif"/></div>
-<div class="flex flex-col gap-4 justify-center md:justify-start">
-  <nav class="flex flex-wrap gap-6 justify-center md:justify-start">
-  <a class="text-parchment/80 hover:text-turmeric transition-colors text-label-caps font-label-caps uppercase" href="menu.html">Menu</a>
-  <a class="text-parchment/80 hover:text-turmeric transition-colors text-label-caps font-label-caps uppercase" href="https://www.instagram.com/delibelly_india" target="_blank">Instagram</a>
-  <span class="text-parchment/80 text-label-caps font-label-caps uppercase flex items-center gap-2">Contact: <a class="hover:text-turmeric transition-colors" href="tel:+918956928081">+918956928081</a> | <a class="hover:text-turmeric transition-colors" href="tel:+918956928087">+918956928087</a></span>
-  </nav>
-  <div class="mt-4 flex flex-col gap-2 text-center md:text-left items-center md:items-start">
-      <span class="text-parchment font-label-caps text-[8px] uppercase tracking-wider font-bold">Hours</span>
-      <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-parchment/80 text-[8px] max-w-[260px] text-left">
-          <span>Monday</span><span>11:30 am - 11:59 pm</span>
-          <span>Tuesday</span><span>11:30 am - 11:59 pm</span>
-          <span>Wednesday</span><span>11:30 am - 11:59 pm</span>
-          <span>Thursday</span><span>11:30 am - 11:59 pm</span>
-          <span>Friday</span><span>11:30 am - 11:59 pm</span>
-          <span>Saturday</span><span>11:30 am - 11:59 pm</span>
-          <span>Sunday</span><span>11:30 am - 11:59 pm</span>
+<footer class="bg-clove-brown dark:bg-surface-container-lowest w-full pt-16 pb-8 px-margin-mobile md:px-margin-desktop text-parchment/80 mt-auto border-t-4 border-primary fade-up-element is-visible">
+  <div class="max-w-container-max mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-12">
+    
+    <!-- Brand Area -->
+    <div class="flex flex-col items-center md:items-start gap-6">
+      <a href="index.html" class="inline-block bg-parchment rounded-full p-1 hover:scale-105 transition-transform shadow-lg">
+        <img alt="Mascot" class="h-24 w-auto object-contain rounded-full" oncontextmenu="return false;" ondragstart="return false;" style="user-select: none; -webkit-user-drag: none; pointer-events: none;" src="assets/lv_0_20260716003959.gif"/>
+      </a>
+      <p class="text-center md:text-left text-sm font-body-md max-w-[200px] leading-relaxed">
+        Experience a spice-market-meets-modernist journey right on your plate. Unapologetically delicious.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="flex flex-col items-center md:items-start gap-4">
+      <h3 class="text-parchment font-label-caps uppercase tracking-widest font-bold border-b border-turmeric/30 pb-2 w-max">Quick Links</h3>
+      <nav class="flex flex-col items-center md:items-start gap-3 text-sm">
+        <a class="hover:text-turmeric transition-colors flex items-center gap-2" href="index.html"><span class="material-symbols-outlined text-[18px]">home</span> Home</a>
+        <a class="hover:text-turmeric transition-colors flex items-center gap-2" href="menu.html"><span class="material-symbols-outlined text-[18px]">restaurant_menu</span> Menu</a>
+        <a class="hover:text-turmeric transition-colors flex items-center gap-2" href="https://www.instagram.com/delibelly_india" target="_blank"><span class="material-symbols-outlined text-[18px]">photo_camera</span> Instagram</a>
+      </nav>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="flex flex-col items-center md:items-start gap-4">
+      <h3 class="text-parchment font-label-caps uppercase tracking-widest font-bold border-b border-turmeric/30 pb-2 w-max">Contact Us</h3>
+      <div class="flex flex-col items-center md:items-start gap-3 text-sm">
+        <a class="hover:text-turmeric transition-colors flex items-center gap-2" href="tel:+918956928081">
+          <span class="material-symbols-outlined text-[18px]">phone</span> +91 89569 28081
+        </a>
+        <a class="hover:text-turmeric transition-colors flex items-center gap-2" href="tel:+918956928087">
+          <span class="material-symbols-outlined text-[18px]">phone</span> +91 89569 28087
+        </a>
+        <div class="flex items-start gap-2 mt-2 max-w-[200px] text-center md:text-left">
+          <span class="material-symbols-outlined text-[18px] mt-0.5">location_on</span>
+          <span>Deli Belly, Premium Dining, India</span>
+        </div>
       </div>
+    </div>
+
+    <!-- Business Hours -->
+    <div class="flex flex-col items-center md:items-start gap-4">
+      <h3 class="text-parchment font-label-caps uppercase tracking-widest font-bold border-b border-turmeric/30 pb-2 w-max">Business Hours</h3>
+      <ul class="w-full max-w-[220px] text-[11px] flex flex-col gap-1.5 font-mono tracking-tight">
+        <li class="flex justify-between border-b border-parchment/10 pb-1"><span>Monday</span><span class="text-parchment font-bold">11:30 am - 11:59 pm</span></li>
+        <li class="flex justify-between border-b border-parchment/10 pb-1"><span>Tuesday</span><span class="text-parchment font-bold">11:30 am - 11:59 pm</span></li>
+        <li class="flex justify-between border-b border-parchment/10 pb-1"><span>Wednesday</span><span class="text-parchment font-bold">11:30 am - 11:59 pm</span></li>
+        <li class="flex justify-between border-b border-parchment/10 pb-1"><span>Thursday</span><span class="text-parchment font-bold">11:30 am - 11:59 pm</span></li>
+        <li class="flex justify-between border-b border-parchment/10 pb-1"><span>Friday</span><span class="text-parchment font-bold">11:30 am - 11:59 pm</span></li>
+        <li class="flex justify-between border-b border-parchment/10 pb-1"><span>Saturday</span><span class="text-parchment font-bold">11:30 am - 11:59 pm</span></li>
+        <li class="flex justify-between"><span>Sunday</span><span class="text-parchment font-bold">11:30 am - 11:59 pm</span></li>
+      </ul>
+    </div>
+
   </div>
+
+  <!-- Bottom Bar -->
+  <div class="max-w-container-max mx-auto border-t border-parchment/20 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
+    <p class="text-[11px] text-parchment/60">&copy; 2024 Deli Belly. All rights reserved.</p>
+    <p class="text-xs font-bold text-turmeric tracking-widest neon-glow uppercase">❤️ Dil Se Belly Tak</p>
   </div>
-<div class="text-body-md font-body-md text-parchment/60 md:text-right text-sm">
-                © 2024 Deli Belly. ❤️ Dil Se Belly Tak.
-            </div>
-</div>
 </footer>
 <script>
         // Intersection Observer for scroll animations
