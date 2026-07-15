@@ -1,0 +1,1957 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu | Cinematic Motion Variant - Deli Belly</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;family=Be+Vietnam+Pro:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#5e4200",
+                        "background": "#fcf9f8",
+                        "on-primary-container": "#fffbff",
+                        "on-primary-fixed": "#40000b",
+                        "on-tertiary-fixed": "#2d1604",
+                        "inverse-primary": "#ffb3b4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#eabda0",
+                        "tertiary-fixed": "#ffdcc6",
+                        "primary": "#b12037",
+                        "on-surface-variant": "#594041",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#fffbff",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#fcf9f8",
+                        "secondary": "#7c5800",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-dim": "#dcd9d9",
+                        "secondary-fixed-dim": "#ffba20",
+                        "primary-container": "#d43b4d",
+                        "on-tertiary": "#ffffff",
+                        "clove-brown": "#3E2723",
+                        "mint-chutney": "#267E3E",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-surface": "#1b1b1b",
+                        "secondary-fixed": "#ffdea8",
+                        "surface-container": "#f0eded",
+                        "primary-fixed": "#ffdada",
+                        "on-background": "#1b1b1b",
+                        "on-secondary-fixed": "#271900",
+                        "surface-variant": "#e5e2e1",
+                        "on-error": "#ffffff",
+                        "parchment": "#FCF9F2",
+                        "outline-variant": "#e1bebe",
+                        "surface-tint": "#b52339",
+                        "on-tertiary-fixed-variant": "#5f402a",
+                        "turmeric": "#FFC107",
+                        "on-primary-fixed-variant": "#920024",
+                        "on-secondary-container": "#6b4b00",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#ffb3b4",
+                        "tertiary-container": "#926d54",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#eae7e7",
+                        "neon-rose": "#FF2D55",
+                        "tertiary": "#76553d",
+                        "surface": "#fcf9f8",
+                        "secondary-container": "#feb700",
+                        "error": "#ba1a1a",
+                        "outline": "#8d7070",
+                        "surface-container-highest": "#e5e2e1",
+                        "inverse-surface": "#313030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Space Grotesk"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "price-display": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "price-display": ["20px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .spice-shadow { box-shadow: 0 4px 20px -2px rgba(62, 39, 35, 0.12); }
+        .neon-glow { text-shadow: 0 0 10px rgba(177, 32, 55, 0.6), 0 0 20px rgba(177, 32, 55, 0.4); }
+        .bg-pattern { background-image: radial-gradient(circle at 2px 2px, rgba(62, 39, 35, 0.05) 1px, transparent 0); background-size: 24px 24px; }
+        
+        .slide-in-left { opacity: 0; transform: translateX(-50px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .slide-in-right { opacity: 0; transform: translateX(50px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .slide-in-up { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .is-visible { opacity: 1; transform: translate(0); }
+    </style>
+<style>
+            /* Custom Scrollbar for Sidebar */
+            nav.overflow-y-auto::-webkit-scrollbar {
+                width: 4px;
+            }
+            nav.overflow-y-auto::-webkit-scrollbar-track {
+                background: transparent;
+            }
+            nav.overflow-y-auto::-webkit-scrollbar-thumb {
+                background-color: rgba(0,0,0,0.1);
+                border-radius: 4px;
+            }
+            .dark nav.overflow-y-auto::-webkit-scrollbar-thumb {
+                background-color: rgba(255,255,255,0.1);
+            }
+            nav.overflow-y-auto:hover::-webkit-scrollbar-thumb {
+                background-color: rgba(0,0,0,0.3);
+            }
+            .dark nav.overflow-y-auto:hover::-webkit-scrollbar-thumb {
+                background-color: rgba(255,255,255,0.3);
+            }
+        </style></head>
+<body class="bg-background text-on-background font-body-md bg-pattern min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 bg-parchment/90 dark:bg-clove-brown/90 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<a class="text-headline-md font-display-lg font-extrabold text-primary dark:text-inverse-primary" href="index.html"><img alt="Deli Belly Logo" class="h-12 w-auto object-contain" src="assets/brand_logo/black-%20deli_belly.png"/></a>
+<div class="hidden md:flex gap-8 items-center"><a class="text-on-surface-variant text-label-caps font-label-caps hover:text-primary transition-colors flex items-center gap-1 font-bold" href="index.html"><span class="material-symbols-outlined text-[20px]">arrow_back</span> Back to Home</a></div>
+<div class="flex items-center gap-4">
+<a class="hidden md:block text-on-surface-variant text-label-caps font-label-caps hover:text-primary-container transition-colors" href="javascript:void(0)" onclick="openModal('book-modal')">Book a Table</a>
+<button class="bg-primary text-on-primary text-label-caps font-label-caps px-6 py-3 rounded-full hover:-translate-y-1 hover:shadow-lg transition-transform duration-300" onclick="openModal('order-modal')">
+                    Order Online
+                </button>
+<button class="md:hidden flex items-center justify-center p-2 text-primary bg-primary/10 hover:bg-primary/20 rounded-full ml-2" id="hamburger-btn-menu" onclick="toggleMobileMenu()"><span class="material-symbols-outlined">menu</span></button></div>
+</div>
+<div class="absolute left-0 right-0 top-20 bg-parchment z-40 hidden flex-col items-center py-8 gap-6 border-b-2 border-primary/20 spice-shadow transform -translate-y-2 opacity-0 transition-all duration-300 pointer-events-none origin-top" id="mobile-menu">
+<a class="text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors flex items-center gap-2" href="index.html" onclick="toggleMobileMenu()"><span class="material-symbols-outlined text-lg">arrow_back</span> Home</a>
+<a class="text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors" href="index.html#locations" onclick="toggleMobileMenu()">Locations</a>
+<a class="text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors" href="index.html#about" onclick="toggleMobileMenu()">About Us</a>
+<a class="text-headline-sm font-display-lg text-primary font-bold hover:text-clove-brown transition-colors" href="javascript:void(0)" onclick="toggleMobileMenu(); openModal('book-modal')">Book a Table</a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-12">
+<!-- Header -->
+<header class="text-center mb-16 slide-in-up observer-target">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg font-extrabold text-clove-brown mb-4 neon-glow">Our Menu</h1>
+<p class="text-headline-sm font-display-lg text-primary max-w-2xl mx-auto font-bold mb-3 neon-glow">❤️ Dil Se Belly Tak</p><p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">Indulge in rich spices, tandoori classics, and authentic comfort food crafted with passion.</p>
+</header>
+<!-- Categories Nav (Sticky within main) -->
+<div class="flex flex-col lg:flex-row gap-8 lg:gap-12 relative items-start w-full"><nav class="hidden lg:flex flex-col gap-1 sticky top-24 w-64 shrink-0 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain pb-4"><h3 class="text-headline-sm font-headline-sm text-clove-brown mb-6 pl-4">Categories</h3><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#soya-chaap-specials">Soya Chaap Specials</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#biryani-and-rice">Biryani And Rice</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#super-saver-meals">Super Saver Meals</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#amritsari-kulcha-chole">Amritsari Kulcha Chole</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#main-course-curries">Main Course (Curries)</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#rice-bowls-mini-biryani">Rice Bowls &amp; Mini Biryani</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#starters-indian-chinese">Starters (indian &amp; Chinese)</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#rolls-sandwich">Rolls | Sandwich</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#mumbai-pav-bhaji">Mumbai Pav Bhaji</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#parathas">Parathas</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#sweets">Sweets</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#chaat">Chaat</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#chinese-rice-noodles">Chinese (rice/noodles)</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#chinese-starters-and-soup">Chinese Starters And Soup</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#roti-naan">Roti &amp; Naan</a><a class="text-on-surface-variant hover:text-primary py-3 px-4 text-label-caps font-label-caps transition-colors border-l-2 border-transparent hover:border-turmeric hover:bg-surface-variant/20 rounded-r-lg" href="#drinks-beverages">Drinks (Beverages)</a></nav><div class="flex-1 flex flex-col w-full min-w-0"><section class="mb-24 scroll-mt-32" id="soya-chaap-specials">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Soya Chaap Specials</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Afghani Soya Chaap</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Indulge in a delectable vegetarian delight bursting with rich flavors and succulen... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Indulge in a delectable vegetarian delight bursting with rich flavors and succulent textures. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹274</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Afghani%20Soya%20Chaap.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Chaap Butter Masala</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Succulent tandoori soya chaap cooked in a rich and buttery tomato-based gravy with... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Succulent tandoori soya chaap cooked in a rich and buttery tomato-based gravy with fresh cream, cashews, and aromatic North Indian spices. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹340</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Chaap%20Butter%20Masala.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Chaap Kadhai</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Tandoori soya chaap tossed in a bold and spicy kadhai gravy with onions, tomatoes,... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Tandoori soya chaap tossed in a bold and spicy kadhai gravy with onions, tomatoes, capsicum, crushed coriander, and traditional Indian spices. A flavorful restaurant-style chaap curry with a robust taste. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹340</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Chaap%20Kadhai.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Soya Chaap Labaabdaar</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Smoky tandoori soya chaap simmered in a luxurious lababdar gravy made with tomatoe... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Smoky tandoori soya chaap simmered in a luxurious lababdar gravy made with tomatoes, butter, fresh cream, cashews, and handpicked spices. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹340</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Soya%20Chaap%20Labaabdaar.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Punjabi Soya Chaap</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Punjabi-style grilled soya chaap. Perfect in this weather.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹274</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Punjabi%20Soya%20Chaap.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Malai Soya Chaap</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A creamy and succulent delicacy, perfect for tandoor enthusiasts seeking a rich an... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A creamy and succulent delicacy, perfect for tandoor enthusiasts seeking a rich and flavorful kabab. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹274</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Malai%20Soya%20Chaap.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="biryani-and-rice">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Biryani And Rice</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Dal Khichdi [500ml]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Soul-soothing moong dal khichdi — hearty, homely, and 100% comfort.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹259</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Dal%20Khichdi%20%5B500ml%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Tikka Biryani</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Grilled paneer tikka layered with aromatic rice — a veg biryani favorite.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹339</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Tikka%20Biryani.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Soya Chaap Tikka Biryani</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">High-protein soya chaap biryani bursting with rich tikka flavors.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹339</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Soya%20Chaap%20Tikka%20Biryani.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Soya Chaap Hariyali Tikka Biryani</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Soya Chaap tikka tossed in Hyderabadi gravy.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹339</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Soya%20Chaap%20Hariyali%20Tikka%20Biryani.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Veg Tawa Pulao</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Street-style tawa pulao loaded with veggies and bold masala flavors.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹239</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Veg%20Tawa%20Pulao.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">DB Veg Biryani</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Our signature veg biryani with slow-cooked spices and garden-fresh veggies.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹310</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/DB%20Veg%20Biryani.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Jeera Rice</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Fragrant basmati rice tempered with cumin, the perfect comfort side.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹190</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Jeera%20Rice.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="super-saver-meals">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Super Saver Meals</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Special Chur Chur Naan Thali</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Our special चुर चुर naan thali is two fulfilling चुर चुर naan served with paneer b... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Our special चुर चुर naan thali is two fulfilling चुर चुर naan served with paneer butter masala, dal makhani, raita, and rice. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹380</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Special%20Chur%20Chur%20Naan%20Thali.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Veg Thali</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A delightful assortment of vegetarian delicacies served in a traditional platter f... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A delightful assortment of vegetarian delicacies served in a traditional platter for a complete and satisfying meal. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹355</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Veg%20Thali.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Dal Makhani Paneer Tikka Masala Meal</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Creamy lentils with grilled cottage cheese curry</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹325</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Dal%20Makhani%20Paneer%20Tikka%20Masala%20Meal.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Veg Manchurian/paneer Chilly + Fried Rice/hakka Noodles</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Indo-Chinese combo meal</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹289</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Chole Bhature</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Chole (300gms) served with two bhature and pickle. This is the best Chole Bhature... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Chole (300gms) served with two bhature and pickle. This is the best Chole Bhature in Pune! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹250</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Chole%20Bhature.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Chole Bhature+lassi</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Chole Bhature is a popular North Indian dish, typically served with a refreshing L... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Chole Bhature is a popular North Indian dish, typically served with a refreshing Lassi. Top-rating Chole Bhature combo! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹329</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Chole%20Bhature%2Blassi.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Puri Sabzi</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Puri Sabji/Puri Bhaji is classic Indian comfort meal. Add our Mawa Jalebi for the... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Puri Sabji/Puri Bhaji is classic Indian comfort meal. Add our Mawa Jalebi for the perfect end. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹239</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Bhature</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">A crisp, deep-fried bread. Add it with our Chole!</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹50</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Bhature.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="amritsari-kulcha-chole">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Amritsari Kulcha Chole</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Aloo Kulcha Chole</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Aloo Kulcha are soft leavened flatbreads stuffed with a mashed potato filling. The... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Aloo Kulcha are soft leavened flatbreads stuffed with a mashed potato filling. The popular aloo kulcha recipe is from the Punjabi cuisine. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹275</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Aloo%20Kulcha%20Chole.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Butter Garlic Kulcha Chole</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Garlic-flavored bread with chickpea curry meal</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹275</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Butter%20Garlic%20Kulcha%20Chole.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Kulche Chole</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">This recipe has a spiced, savory and lightly tangy paneer (Indian cottage cheese)... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">This recipe has a spiced, savory and lightly tangy paneer (Indian cottage cheese) filling making for a crisp and soft tender flatbread. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹285</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Kulche%20Chole.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Pyaaz Kulcha Chole</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Onion Kulcha is a popular Indian bread made with refined flour and stuffed with a... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Onion Kulcha is a popular Indian bread made with refined flour and stuffed with a spicy onion mixture. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹275</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Pyaaz%20Kulcha%20Chole.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="main-course-curries">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Main Course (Curries)</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Chole Masala</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Spicy, tangy chole in thick masala gravy — the perfect desi bowl.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹275</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Chole%20Masala.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Dal Makhani</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Slow-cooked black dal in a buttery, creamy blend — rich Punjabi comfort.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹280</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Dal%20Makhani.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Dal Tadka</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Yellow dal tempered with ghee, garlic &amp; spices — homestyle and hearty.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹250</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Dal%20Tadka.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Mix Veg Punjabi</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Punjabi-style mix veg sabzi with rustic flavors and homey masala.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹320</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Mix%20Veg%20Punjabi.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Soya Chaap Tikka Masala</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">High-protein soya chaap in spicy tikka-style gravy — bold &amp; satisfying.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹330</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Soya%20Chaap%20Tikka%20Masala.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Butter Masala</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Classic North Indian curry with soft paneer in buttery tomato gravy.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹340</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Butter%20Masala.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Labaabdar</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">A rich, creamy curry with paneer in a slightly tangy, buttery sauce.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹340</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Labaabdar.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Tikka Masala</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Tandoori paneer tikka cubes simmered in a bold, smoky masala.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹340</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Tikka%20Masala.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Shahi Kaju Paneer Masala</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Royal paneer curry with cashews in a rich, creamy Mughlai gravy.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹360</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Shahi%20Kaju%20Paneer%20Masala.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Veg Handi</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Mixed veggies slow-cooked in a handi with aromatic spices and creamy curry.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹320</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Veg%20Handi.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="rice-bowls-mini-biryani">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Rice Bowls &amp; Mini Biryani</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Chole Rice Bowl</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Chole served with rice and onion.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹239</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Chole%20Rice%20Bowl.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Dal Makhani Rice Bowl</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Creamy tasty dal makhani paired with rice and onion</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹245</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Dal%20Makhani%20Rice%20Bowl.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Dal Makhni Rice Bowl+buttermilk</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Our signature Dal Makhni served with rice in a bowl. Served with chilled buttermil... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Our signature Dal Makhni served with rice in a bowl. Served with chilled buttermilk. Perfect meal at any time of the day! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹289</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Dal%20Makhni%20Rice%20Bowl%2Bbuttermilk.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Ghar Wala Dal Tadka+rice</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Made home style, this bowl of comfort is a slow simmered yellow lentils tempered w... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Made home style, this bowl of comfort is a slow simmered yellow lentils tempered with garlic, cumin and red chilli. Served with long grain rice. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹199</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Ghar%20Wala%20Dal%20Tadka%2Brice.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Manchurian + Fried Rice</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Manchurian served with fried rice.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹269</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Manchurian%20%2B%20Fried%20Rice.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Manchurian-hakka Noodle Bowl</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Manchurian hakka noodle bowl</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹269</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Mini Paneer Tikka Biryani</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Smoky paneer tikka layered with masala rice in a compact biryani bowl.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹260</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Mini%20Paneer%20Tikka%20Biryani.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Mini Soya Chaap Tikka Biryani</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Protein-packed soya chaap tikka meets biryani masala in a mini meal.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹260</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Mini%20Soya%20Chaap%20Tikka%20Biryani.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Mini Veg Biryani</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Spiced veggie biryani in a perfect single-serve portion.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹239</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Mini%20Veg%20Biryani.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Tikka Masala Rice Bowl</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Paneer tikka in rich gravy served with rice and onion</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹260</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Tikka%20Masala%20Rice%20Bowl.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="starters-indian-chinese">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Starters (indian &amp; Chinese)</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Cheese Corn Tikki</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Crispy, golden, cheesy corn tikki. Perfect snack or starter!</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹224</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Cheese%20Corn%20Tikki.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Manchurian (Dry)[10pc]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Crispy vegetable balls, tossed in the Indo-chinese way! Best starter near you!</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹235</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Manchurian%20%28Dry%29%5B10pc%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Dahi Kabab [6pc]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Dahi kabab are crisp, soft and tasty kababs made with curd,paneer, spices. Fried t... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Dahi kabab are crisp, soft and tasty kababs made with curd,paneer, spices. Fried to perfection. Bestseller starter!! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹224</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Dahi%20Kabab%20%5B6pc%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Hara Bhara Kebab [6 Pc]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Hara Bhara Kabab are a popular healthy and delicious appetizer cum snack made with... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Hara Bhara Kabab are a popular healthy and delicious appetizer cum snack made with spinach, potatoes, peas, spices and herbs. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹224</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Hara%20Bhara%20Kebab%20%5B6%20Pc%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Chilli [10pc]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Chilli Paneer is a popular Indo-Chinese dish where cubes of fried crispy paneer ar... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Chilli Paneer is a popular Indo-Chinese dish where cubes of fried crispy paneer are tossed in a spicy sauce made with soy sauce, vinegar, chili sauce! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹304</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Chilli%20%5B10pc%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Tikka [6pc]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Paneer Tikka is popular Indian appetizer made with cubes of paneer &amp; veggies marin... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Paneer Tikka is popular Indian appetizer made with cubes of paneer &amp; veggies marinated with yogurt and spices, grilled in tandoor. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹304</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Tikka%20%5B6pc%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="rolls-sandwich">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Rolls | Sandwich</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Tikka Kaathi Roll</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">We load the Kaathi roll with top quality paneer. This is a customer favourite, the... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">We load the Kaathi roll with top quality paneer. This is a customer favourite, the best Paneer Tikka Kaathi Roll you will ever try. Trust us, and rate us! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹239</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Tikka%20Kaathi%20Roll.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Soya Chaap Kaathi Roll</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">This Kaathi roll is a burst of flavours!</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹239</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="mumbai-pav-bhaji">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Mumbai Pav Bhaji</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Cheese Pav Bhaji (2pav)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Indulge in our rich, buttery Cheese Pav Bhaji loaded with spicy mashed veggies and... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Indulge in our rich, buttery Cheese Pav Bhaji loaded with spicy mashed veggies and topped with melted cheese. Served with toasted pav, it’s the ultimate street food delight reimagined! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹189</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Cheese%20Pav%20Bhaji%20%282pav%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Extra Jodi Pav</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Two buttery pav!</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹40</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Extra%20Jodi%20Pav.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Pav Bhaji (3 Pav) + Dahi Bhalla</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Pav bhaji served with dahi bhalla</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹229</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Pav%20Bhaji%20%283%20Pav%29%20%2B%20Dahi%20Bhalla.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">DB Special Pav Bhaji (2 Pav)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Authentic Mumbai-style Pav Bhaji made with fresh vegetables, signature spices, and... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Authentic Mumbai-style Pav Bhaji made with fresh vegetables, signature spices, and extra butter. Served hot with soft, toasted pav for the ultimate street food experience! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹150</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/DB%20Special%20Pav%20Bhaji%20%282%20Pav%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="parathas">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Parathas</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Aloo Cheese Paratha</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Indulge in our classic Aloo Paratha, elevated with a generous, gooey layer of chee... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Indulge in our classic Aloo Paratha, elevated with a generous, gooey layer of cheese. Perfectly spiced mashed potatoes wrapped in crispy, buttery whole-wheat dough. A cheesy twist on a North Indian favourite.Served with pickle and butter. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹200</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Aloo%20Cheese%20Paratha.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Aloo Paratha</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Aloo paratha is a paratha stuffed with potato filling,perfect for breakfast. Add b... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Aloo paratha is a paratha stuffed with potato filling,perfect for breakfast. Add butter, to make it tastier.Served with pickle and butter. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹170</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Aloo%20Paratha.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Aloo Pyaaz Paratha</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A comforting, authentic Punjabi classic cooked in rich ghee/oil,generously stuffed... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A comforting, authentic Punjabi classic cooked in rich ghee/oil,generously stuffed with a perfectly spiced mixture of mashed potatoes and finely chopped onions.Served with pickle and butter. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹195</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Aloo%20Pyaaz%20Paratha.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Cheese Aloo Pyaaz Paratha</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Oozy and cheesy! Our stuffed Aloo Pyaz Paratha is packed with perfectly spiced pot... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Oozy and cheesy! Our stuffed Aloo Pyaz Paratha is packed with perfectly spiced potatoes, finely chopped onions, and a generous layer of melted cheese, cooked to a crispy perfection in ghee.Served with pickle and butter. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹218</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Cheese%20Aloo%20Pyaaz%20Paratha.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Cheese Paneer Parathas</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Rich &amp; Cheesy Paneer Paratha: A perfectly stuffed, crispy whole wheat paratha pack... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Rich &amp; Cheesy Paneer Paratha: A perfectly stuffed, crispy whole wheat paratha packed with freshly grated paneer and melting cheese, seasoned with secret spices.Served with pickle and butter. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹218</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Cheese%20Paneer%20Parathas.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Paratha</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A popular North Indian favorite, this wholesome, crispy whole-wheat paratha is gen... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A popular North Indian favorite, this wholesome, crispy whole-wheat paratha is generously stuffed with spiced, freshly grated paneer (cottage cheese).Served with pickle and butter. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹195</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Paratha.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="sweets">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Sweets</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Desi Ghee Malpua (4pc)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Malpua is a traditional North Indian sweet of sugar syrup coated pancakes made wit... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Malpua is a traditional North Indian sweet of sugar syrup coated pancakes made with all-purpose flour, curd (yogurt), spices, khoya (dried milk solids) <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹170</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Desi%20Ghee%20Malpua%20%284pc%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Desi Ghee Malpua -10 Pieces (offer Price-valid For 8th March)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Crispy edges, soft heart! Authentic Malpua soaked in sugar syrup, packed with prem... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Crispy edges, soft heart! Authentic Malpua soaked in sugar syrup, packed with premium dry fruits and cooked in pure ghee. The ultimate Indian dessert for large gatherings. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹314</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Desi Ghee Mawa Jalebi (4pc)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Desi Ghee Mawa Jalebi is a popular Indian sweet dish known for its rich and indulg... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Desi Ghee Mawa Jalebi is a popular Indian sweet dish known for its rich and indulgent flavour. It's a variation of the traditional jalebi, but made of mawa (or khoya) and saffron. This is our most loved sweet. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹200</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Desi%20Ghee%20Mawa%20Jalebi%20%284pc%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Gulab Jamun (pack Of 2)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Sweet fried milk dough balls in syrup</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹124</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Gulab%20Jamun%20%28pack%20Of%202%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Desi Ghee Malpua (pack Of 2)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Sweet pancakes fried in clarified butter</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹114</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Desi%20Ghee%20Malpua%20%28pack%20Of%202%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Desi Ghee Mawa Jalebi (pack Of 2)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Milk solids-enriched sweet fried spirals</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹124</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Desi%20Ghee%20Mawa%20Jalebi%20%28pack%20Of%202%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Rabdi + 4 Desi Ghee Malpua</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Desi ghee Malpua and rabdi. Desi ghee used.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹330</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Rabdi%20%2B%204%20Desi%20Ghee%20Malpua.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Rabdi + 4 Desi Ghee Mawa Jalebi</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Satisfy your sweet cravings with our special combo: creamy Rabdi and 4 irresistibl... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Satisfy your sweet cravings with our special combo: creamy Rabdi and 4 irresistible Desi Ghee Mawa Jalebis. The perfect pairing of textures and flavors in every bite! Order now! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹330</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Rabdi%20%2B%204%20Desi%20Ghee%20Mawa%20Jalebi.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Rabdi + 5 Gulab Jamun</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Thickened milk dessert with sweet dumplings</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹345</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Rabdi%20%2B%205%20Gulab%20Jamun.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Rabdi (250ml)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Experience the centuries-old culinary heritage of India with every spoonful of thi... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Experience the centuries-old culinary heritage of India with every spoonful of this delectable Rabdi. This slow-cooked dairy dessert transforms simple ingredients into a luxurious treat. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹265</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Rabdi%20%28250ml%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="chaat">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Chaat</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Aloo Tikki Chaat (2 Pc)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">This classic North Indian street food features two aloo tikki served hot, topped w... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">This classic North Indian street food features two aloo tikki served hot, topped with sweet and sour tamarind chutney, spicy green chutney, creamy dahi,  onions, chole, and fresh coriander. Customise as you like it! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹205</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Aloo%20Tikki%20Chaat%20%282%20Pc%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Bhalla Papdi Chaat</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A mix of Bhalla/Wada and papdi, topped with dahi, chutneys, spices, and a lot more... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A mix of Bhalla/Wada and papdi, topped with dahi, chutneys, spices, and a lot more flavours. Trust our chaats, you won't regret. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹190</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Dahi Bhalla/ Dahi Wada</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Bhallas or wadas soaked in creamy dahi topped with various sweet and tangy chutney... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Bhallas or wadas soaked in creamy dahi topped with various sweet and tangy chutneys and spices. Try ours, you will love it ! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹139</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Papdi Chaat</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A popular Indian chaat snack made with crisp fried papdis, sweet sour and spicy ch... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A popular Indian chaat snack made with crisp fried papdis, sweet sour and spicy chutneys, yogurt and sev. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹180</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Papdi%20Chaat.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Samosa Chaat</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Try our tangy and spicy Samosa Chaat. We make our samosas, top it with chole, dahi... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Try our tangy and spicy Samosa Chaat. We make our samosas, top it with chole, dahi and chutneys! Add an extra samosa at just Rs 25! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹215</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Samosa%20Chaat.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="chinese-rice-noodles">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Chinese (rice/noodles)</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Hakka Noodles</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A delectable fusion of flavors that will transport your taste buds to the streets... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A delectable fusion of flavors that will transport your taste buds to the streets of Hakka, featuring delightful vegetables and tender noodles. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹270</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Hakka%20Noodles.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Mushroom Fried Rice</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Mushroom tossed with different spices and sauces.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹289</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Mushroom%20Fried%20Rice.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Schezwan Fried Rice</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Delicious Chinese-style fried rice bursting with delectable flavors and a tangy tw... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Delicious Chinese-style fried rice bursting with delectable flavors and a tangy twist. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹270</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Schezwan%20Fried%20Rice.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Triple Schezwan Rice</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A delectable and flavorful medley of vegetables tossed with rice in a savory Chine... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A delectable and flavorful medley of vegetables tossed with rice in a savory Chinese sauce. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹329</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Triple%20Schezwan%20Rice.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Veg Fried Rice</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A delightful Chinese classic featuring a medley of fresh vegetables stir-fried wit... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A delightful Chinese classic featuring a medley of fresh vegetables stir-fried with fragrant rice, offering a tantalizing taste of Asia. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹260</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Veg%20Fried%20Rice.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="chinese-starters-and-soup">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Chinese Starters And Soup</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Chinese Bhel</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Khao aur aish karo Chinese bhel ekdum mast.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹158</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Chinese%20Bhel.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Hot And Sour Soup</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Hot and Sour soup is a Chinese soup that?s savoury, spicy and tangy.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹169</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Hot%20And%20Sour%20Soup.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Manchow Soup (500ml)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Spicy Indo-Chinese vegetable soup</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹169</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Manchow%20Soup%20%28500ml%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Veg Sweet Corn Soup</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A comforting and flavorful soup bursting with the sweetness of corn and infused wi... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A comforting and flavorful soup bursting with the sweetness of corn and infused with a blend of wholesome vegetables. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹169</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Veg%20Sweet%20Corn%20Soup.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="roti-naan">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Roti &amp; Naan</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Aloo Kulcha</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Delicious Aloo Kulcha – tandoor-fresh kulcha stuffed with spiced aloo, perfect wit... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Delicious Aloo Kulcha – tandoor-fresh kulcha stuffed with spiced aloo, perfect with dal, chutney &amp; raita. Add extra butter to make it extra yum! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹129</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Butter Garlic Naan</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A savory and aromatic Indian bread boasting a delightful combination of butter and... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A savory and aromatic Indian bread boasting a delightful combination of butter and garlic flavors. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹110</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Butter%20Garlic%20Naan.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Butter Naan</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">A rich and flavorful Indian bread, lavishly brushed with butter, perfect for savor... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">A rich and flavorful Indian bread, lavishly brushed with butter, perfect for savoring as part of your main course. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹90</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Butter%20Naan.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Butter Roti</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Deliciously flaky and buttery, this veg Roti is a melt-in-your-mouth delight.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹70</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Butter%20Roti.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Chur Chur Naan</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Authentic Punjabi Chur Chur Naan – crispy, buttery, flaky naan stuffed with rich f... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Authentic Punjabi Chur Chur Naan – crispy, buttery, flaky naan stuffed with rich fillings. Pair it with our Dal Makhni! <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹140</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Garlic Naan</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Soft, aromatic bread infused with the savory essence of garlic, offering a delight... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Soft, aromatic bread infused with the savory essence of garlic, offering a delightful and flavorful twist to the classic roti. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹100</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Garlic%20Naan.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Paneer Kulcha</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Authentic North Indian Paneer Kulcha – tandoor-fresh bread with savoury paneer stu... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Authentic North Indian Paneer Kulcha – tandoor-fresh bread with savoury paneer stuffing, served hot. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹129</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Paneer%20Kulcha.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Plain Naan</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Soft, fluffy Indian bread bursting with flavorful aroma, perfect for savoring alon... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Soft, fluffy Indian bread bursting with flavorful aroma, perfect for savoring alongside your favorite curry or as a delectable standalone treat. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹80</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Plain%20Naan.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Tandoori Roti [Wheat]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Whole wheat roti prepared in the tandoor.</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹60</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Tandoori%20Roti%20%5BWheat%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section><section class="mb-24 scroll-mt-32" id="drinks-beverages">
+<h2 class="text-headline-md font-headline-md font-bold text-clove-brown mb-8 border-l-4 border-turmeric pl-4">Drinks (Beverages)</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Cold Coffee</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Beat the heat with our refreshing cold coffee! Brewed to perfection and chilled to... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Beat the heat with our refreshing cold coffee! Brewed to perfection and chilled to your liking, it's the perfect pick-me-up on a warm day. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹139</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Cold%20Coffee.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Jaljeera Soda</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Jal jeera soda is a perfect summer drink, made using mint leaves, coriander leaves... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Jal jeera soda is a perfect summer drink, made using mint leaves, coriander leaves, Indian spice powders, and plain soda. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹84</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Lassi(pack Of Two)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">Because you cannot stop at one!</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹230</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Lassi%28pack%20Of%20Two%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Mango Lassi</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Mango Lassi is a creamy, refreshing yogurt-based drink from India, featuring ripe... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Mango Lassi is a creamy, refreshing yogurt-based drink from India, featuring ripe mango pulp, yogurt, and a touch of sugar. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹135</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/brand logo.jpg" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Special Rabdi Lassi</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Experience the ultimate indulgence with our Special Rabdi Lassi! Freshly made, thi... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Experience the ultimate indulgence with our Special Rabdi Lassi! Freshly made, thick rabdi is combined with creamy and perfectly churned lassi. Each sip offers a harmonious blend of sweetness and a hint of aromatic spices. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹160</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Special%20Rabdi%20Lassi.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Lassi [300ml]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Lassi is a popular yogurt-based beverage from India, typically made by blending yo... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Lassi is a popular yogurt-based beverage from India, typically made by blending yogurt with water, and sometimes sweetener or spices. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹135</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Lassi%20%5B300ml%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Buttermilk [300ml]</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]"><span class="short-text">Spiced chaas bursting with flavor! Our tangy buttermilk infused with roasted cumin... <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read more</button></span><span class="full-text hidden">Spiced chaas bursting with flavor! Our tangy buttermilk infused with roasted cumin, fresh coriander, ginger, and a hint of green chili. A cooling and digestive delight. <button class="text-primary hover:underline font-bold text-sm ml-1" onclick="toggleReadMore(this)">read less</button></span></p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹84</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Buttermilk%20%5B300ml%5D.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+<article class="bg-parchment rounded-xl flex gap-4 spice-shadow slide-in-left observer-target hover:-translate-y-1 transition-transform duration-300 border border-transparent hover:border-outline-variant/30 group p-3">
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md font-bold text-clove-brown group-hover:text-primary transition-colors text-[18px]">Coke (250ml)</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-[14px]">250 ML COKE. (Please check the bottle size before ordering).</p>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-price-display font-price-display font-bold text-clove-brown">₹65</span>
+</div>
+</div>
+<div class="shrink-0 rounded-lg overflow-hidden relative shadow-sm w-24 h-24">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 lazy-image" data-src="assets/item-images/Coke%20%28250ml%29.avif" decoding="async" loading="lazy" oncontextmenu="return false;" ondragstart="return false;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style=" user-select: none; -webkit-user-drag: none;"/>
+</div>
+</article>
+</div></section></div></div>
+<!-- Menu Section: Starters -->
+</main>
+<!-- Footer -->
+<footer class="bg-clove-brown dark:bg-surface-container-lowest mt-auto w-full">
+<div class="w-full py-12 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div>
+<a class="text-headline-md font-display-lg text-parchment block mb-4" href="index.html"><img alt="Deli Belly Logo" class="h-16 w-auto object-contain bg-parchment/80 rounded-lg p-2" src="assets/brand_logo/black-%20deli_belly.png"/></a>
+<p class="text-body-md font-body-md text-parchment/80">© 2024 Deli Belly. Indulgent Flavors, Jolly Vibes.</p>
+</div>
+<div class="flex flex-col gap-3">
+<a class="text-label-caps font-label-caps text-parchment/80 hover:text-turmeric transition-colors" href="#">Menu</a>
+</div>
+<div class="flex flex-col gap-3">
+<a class="text-label-caps font-label-caps text-parchment/80 hover:text-turmeric transition-colors" href="https://www.instagram.com/delibelly_india" target="_blank">Instagram</a>
+<span class="text-parchment/80 text-label-caps font-label-caps uppercase flex items-center gap-2">Contact: <a class="hover:text-turmeric transition-colors" href="tel:+918956928081">+918956928081</a> | <a class="hover:text-turmeric transition-colors" href="tel:+918956928087">+918956928087</a></span>
+</div>
+</div>
+</footer>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Animation Observer (Unobserves after first trigger to prevent lag)
+            const animationObserverOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const animationObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, animationObserverOptions);
+
+            document.querySelectorAll('.observer-target').forEach(el => {
+                animationObserver.observe(el);
+            });
+
+            // 2. High-Security Canvas Rendering Observer
+            const lazyImageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        if (img.dataset.src) {
+                            const src = img.dataset.src;
+                            
+                            // Create hidden image to fetch data
+                            const tempImg = new Image();
+                            
+                            tempImg.onload = () => {
+                                // Create canvas to replace the img element
+                                const canvas = document.createElement('canvas');
+                                canvas.width = tempImg.width;
+                                canvas.height = tempImg.height;
+                                
+                                // Transfer all styling to ensure layout doesn't break
+                                canvas.className = img.className.replace('lazy-image', '').trim();
+                                canvas.style.cssText = img.style.cssText;
+                                
+                                // Strict anti-theft attributes for the canvas
+                                canvas.oncontextmenu = (e) => { e.preventDefault(); return false; };
+                                canvas.ondragstart = (e) => { e.preventDefault(); return false; };
+                                
+                                // Draw the image pixels onto the canvas
+                                const ctx = canvas.getContext('2d');
+                                ctx.drawImage(tempImg, 0, 0);
+                                
+                                // Completely remove original image from DOM and replace with canvas
+                                if (img.parentNode) {
+                                    img.parentNode.replaceChild(canvas, img);
+                                }
+                            };
+                            
+                            // Fallback if canvas rendering fails
+                            tempImg.onerror = () => {
+                                img.src = src;
+                                img.removeAttribute('data-src');
+                                img.classList.remove('lazy-image');
+                            };
+                            
+                            // Trigger the fetch
+                            tempImg.src = src;
+                        } else {
+                            img.classList.remove('lazy-image');
+                        }
+                        // Stop observing once processed
+                        observer.unobserve(img);
+                    }
+                });
+            }, { 
+                root: null,
+                rootMargin: '300px 0px',
+                threshold: 0
+            });
+
+            document.querySelectorAll('.lazy-image').forEach(img => {
+                lazyImageObserver.observe(img);
+            });
+        });
+    </script>
+<script>
+        function toggleReadMore(btn) {
+            const p = btn.closest('p');
+            const shortText = p.querySelector('.short-text');
+            const fullText = p.querySelector('.full-text');
+            if (shortText.classList.contains('hidden')) {
+                shortText.classList.remove('hidden');
+                fullText.classList.add('hidden');
+            } else {
+                shortText.classList.add('hidden');
+                fullText.classList.remove('hidden');
+            }
+        }
+        </script>
+<!-- Order Modal -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center bg-clove-brown/80 backdrop-blur-sm transition-all duration-300 opacity-0 pointer-events-none" id="order-modal">
+<div class="bg-parchment rounded-3xl p-8 w-[90%] max-w-sm spice-shadow relative transform scale-95 transition-transform duration-300 mx-auto">
+<button class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant/50 text-on-surface-variant hover:bg-surface-variant hover:text-clove-brown transition-colors" onclick="closeModal('order-modal')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<h3 class="text-headline-sm font-display-lg text-clove-brown font-extrabold mb-2 text-center">Order Online</h3>
+<p class="text-body-sm text-on-surface-variant text-center mb-8">Choose your preferred delivery partner.</p>
+<div class="flex flex-col gap-4">
+<a class="w-full bg-[#cb202d] text-white py-4 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#a61723] hover:-translate-y-1 transition-all spice-shadow" href="https://www.zomato.com/pune/deli-belly-1-nigdi/order" target="_blank">
+<span class="text-lg">Zomato</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="w-full bg-[#fc8019] text-white py-4 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#e06a12] hover:-translate-y-1 transition-all spice-shadow" href="https://www.swiggy.com/city/pune/deli-belly-sector-27-nigdi-rest373605" target="_blank">
+<span class="text-lg">Swiggy</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Book Table Modal -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center bg-clove-brown/80 backdrop-blur-sm transition-all duration-300 opacity-0 pointer-events-none" id="book-modal">
+<div class="bg-parchment rounded-3xl p-8 w-[90%] max-w-sm spice-shadow relative transform scale-95 transition-transform duration-300 mx-auto">
+<button class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant/50 text-on-surface-variant hover:bg-surface-variant hover:text-clove-brown transition-colors" onclick="closeModal('book-modal')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<h3 class="text-headline-sm font-display-lg text-clove-brown font-extrabold mb-2 text-center">Book a Table</h3>
+<p class="text-body-sm text-on-surface-variant text-center mb-8">Reserve your spot through these platforms.</p>
+<div class="flex flex-col gap-4">
+<a class="w-full bg-[#cb202d] text-white py-3 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#a61723] hover:-translate-y-1 transition-all spice-shadow" href="https://www.zomato.com/pune/deli-belly-1-nigdi/book" target="_blank">
+<span class="text-md">Zomato</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<a class="w-full bg-[#111111] text-white py-3 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#333333] hover:-translate-y-1 transition-all spice-shadow" href="https://www.district.in/dining/pune/deli-belly-1-nigdi" target="_blank">
+<span class="text-md">District</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<a class="w-full bg-[#fc8019] text-white py-3 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#e06a12] hover:-translate-y-1 transition-all spice-shadow" href="https://www.swiggy.com/restaurants/pune/nigdi/deli-belly-373605/dineout" target="_blank">
+<span class="text-md">Swiggy</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<script>
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                // Small delay to allow display:flex to apply before transitioning opacity
+                setTimeout(() => {
+                    modal.classList.remove('opacity-0', 'pointer-events-none');
+                    modal.children[0].classList.remove('scale-95');
+                    modal.children[0].classList.add('scale-100');
+                }, 10);
+                document.body.style.overflow = 'hidden'; // Prevent background scrolling
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('opacity-0', 'pointer-events-none');
+                modal.children[0].classList.remove('scale-100');
+                modal.children[0].classList.add('scale-95');
+                setTimeout(() => {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }, 300); // match transition duration
+                document.body.style.overflow = '';
+            }
+        }
+        
+        // Close modal when clicking outside the content box
+        document.addEventListener('click', function(event) {
+            ['order-modal', 'book-modal'].forEach(id => {
+                const modal = document.getElementById(id);
+                if (modal && !modal.classList.contains('hidden')) {
+                    if (event.target === modal) {
+                        closeModal(id);
+                    }
+                }
+            });
+        });
+    </script>
+<script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) {
+                if (menu.classList.contains('hidden')) {
+                    menu.classList.remove('hidden');
+                    menu.classList.add('flex');
+                    setTimeout(() => {
+                        menu.classList.remove('opacity-0', '-translate-y-2', 'pointer-events-none');
+                        menu.classList.add('opacity-100', 'translate-y-0');
+                    }, 10);
+                } else {
+                    menu.classList.remove('opacity-100', 'translate-y-0');
+                    menu.classList.add('opacity-0', '-translate-y-2', 'pointer-events-none');
+                    setTimeout(() => {
+                        menu.classList.add('hidden');
+                        menu.classList.remove('flex');
+                    }, 300);
+                }
+            }
+        }
+    </script>
+<!-- Mobile Category FAB -->
+<button class="lg:hidden fixed bottom-6 right-6 z-40 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center hover:-translate-y-1 transition-transform duration-300" id="mobile-cat-fab" onclick="toggleMobileCat()">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+<!-- Mobile Category Drawer -->
+<div class="lg:hidden fixed inset-0 z-50 pointer-events-none hidden flex-col justify-end" id="mobile-cat-drawer">
+<div class="absolute inset-0 bg-clove-brown/60 backdrop-blur-sm opacity-0 transition-opacity duration-300" id="mobile-cat-overlay" onclick="toggleMobileCat()"></div>
+<div class="relative bg-parchment rounded-t-[2rem] w-full max-h-[75vh] p-6 pt-8 transform translate-y-full transition-transform duration-300 shadow-2xl flex flex-col pointer-events-auto" id="mobile-cat-sheet">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-headline-md font-display-lg text-clove-brown font-extrabold">Categories</h3>
+<button class="w-10 h-10 flex items-center justify-center bg-surface-variant/50 hover:bg-surface-variant rounded-full text-on-surface-variant transition-colors" onclick="toggleMobileCat()">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto hide-scrollbar flex flex-col gap-1 pb-8">
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#soya-chaap-specials" onclick="toggleMobileCat()">Soya Chaap Specials</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#biryani-and-rice" onclick="toggleMobileCat()">Biryani And Rice</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#super-saver-meals" onclick="toggleMobileCat()">Super Saver Meals</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#amritsari-kulcha-chole" onclick="toggleMobileCat()">Amritsari Kulcha Chole</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#main-course-curries" onclick="toggleMobileCat()">Main Course (Curries)</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#rice-bowls-mini-biryani" onclick="toggleMobileCat()">Rice Bowls &amp; Mini Biryani</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#starters-indian-chinese" onclick="toggleMobileCat()">Starters (indian &amp; Chinese)</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#rolls-sandwich" onclick="toggleMobileCat()">Rolls | Sandwich</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#mumbai-pav-bhaji" onclick="toggleMobileCat()">Mumbai Pav Bhaji</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#parathas" onclick="toggleMobileCat()">Parathas</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#sweets" onclick="toggleMobileCat()">Sweets</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#chaat" onclick="toggleMobileCat()">Chaat</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#chinese-rice-noodles" onclick="toggleMobileCat()">Chinese (rice/noodles)</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#chinese-starters-and-soup" onclick="toggleMobileCat()">Chinese Starters And Soup</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#roti-naan" onclick="toggleMobileCat()">Roti &amp; Naan</a>
+<a class="block text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors py-3 border-b border-outline-variant/10" href="#drinks-beverages" onclick="toggleMobileCat()">Drinks (Beverages)</a>
+</div>
+</div>
+</div>
+<script>
+        function toggleMobileCat() {
+            const drawer = document.getElementById('mobile-cat-drawer');
+            const overlay = document.getElementById('mobile-cat-overlay');
+            const sheet = document.getElementById('mobile-cat-sheet');
+            
+            if (drawer && drawer.classList.contains('hidden')) {
+                drawer.classList.remove('hidden');
+                drawer.classList.add('flex');
+                setTimeout(() => {
+                    overlay.classList.remove('opacity-0');
+                    overlay.classList.add('opacity-100');
+                    sheet.classList.remove('translate-y-full');
+                    sheet.classList.add('translate-y-0');
+                    document.body.style.overflow = 'hidden';
+                }, 10);
+            } else if (drawer) {
+                overlay.classList.remove('opacity-100');
+                overlay.classList.add('opacity-0');
+                sheet.classList.remove('translate-y-0');
+                sheet.classList.add('translate-y-full');
+                document.body.style.overflow = '';
+                setTimeout(() => {
+                    drawer.classList.add('hidden');
+                    drawer.classList.remove('flex');
+                }, 300);
+            }
+        }
+    </script>
+</body></html>

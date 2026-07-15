@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth overflow-x-hidden w-full max-w-[100vw]" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deli Belly | Cinematic Motion Variant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Be+Vietnam+Pro:wght@400&amp;family=Space+Grotesk:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#5e4200",
+                    "background": "#fcf9f8",
+                    "on-primary-container": "#fffbff",
+                    "on-primary-fixed": "#40000b",
+                    "on-tertiary-fixed": "#2d1604",
+                    "inverse-primary": "#ffb3b4",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#eabda0",
+                    "tertiary-fixed": "#ffdcc6",
+                    "primary": "#b12037",
+                    "on-surface-variant": "#594041",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#fffbff",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#fcf9f8",
+                    "secondary": "#7c5800",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-dim": "#dcd9d9",
+                    "secondary-fixed-dim": "#ffba20",
+                    "primary-container": "#d43b4d",
+                    "on-tertiary": "#ffffff",
+                    "clove-brown": "#3E2723",
+                    "mint-chutney": "#267E3E",
+                    "inverse-on-surface": "#f3f0ef",
+                    "on-surface": "#1b1b1b",
+                    "secondary-fixed": "#ffdea8",
+                    "surface-container": "#f0eded",
+                    "primary-fixed": "#ffdada",
+                    "on-background": "#1b1b1b",
+                    "on-secondary-fixed": "#271900",
+                    "surface-variant": "#e5e2e1",
+                    "on-error": "#ffffff",
+                    "parchment": "#FCF9F2",
+                    "outline-variant": "#e1bebe",
+                    "surface-tint": "#b52339",
+                    "on-tertiary-fixed-variant": "#5f402a",
+                    "turmeric": "#FFC107",
+                    "on-primary-fixed-variant": "#920024",
+                    "on-secondary-container": "#6b4b00",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#ffb3b4",
+                    "tertiary-container": "#926d54",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#eae7e7",
+                    "neon-rose": "#FF2D55",
+                    "tertiary": "#76553d",
+                    "surface": "#fcf9f8",
+                    "secondary-container": "#feb700",
+                    "error": "#ba1a1a",
+                    "outline": "#8d7070",
+                    "surface-container-highest": "#e5e2e1",
+                    "inverse-surface": "#313030"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-desktop": "40px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": [
+                            "Space Grotesk"
+                    ],
+                    "headline-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "display-lg-mobile": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "body-md": [
+                            "Be Vietnam Pro"
+                    ],
+                    "body-lg": [
+                            "Be Vietnam Pro"
+                    ],
+                    "price-display": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "display-lg": [
+                            "Plus Jakarta Sans"
+                    ]
+            },
+            "fontSize": {
+                    "label-caps": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "display-lg-mobile": [
+                            "36px",
+                            {
+                                    "lineHeight": "42px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "800"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "price-display": [
+                            "20px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "800"
+                            }
+                    ]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .spice-shadow {
+            box-shadow: 0 10px 25px -5px rgba(62, 39, 35, 0.1), 0 8px 10px -6px rgba(62, 39, 35, 0.1);
+        }
+        .neon-glow {
+            text-shadow: 0 0 10px rgba(177, 32, 55, 0.5), 0 0 20px rgba(177, 32, 55, 0.3);
+        }
+        
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .fade-up-element {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .fade-up-element.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-text {
+            clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+            transition: clip-path 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+        .reveal-text.is-visible {
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        }
+
+        .stagger-1 { transition-delay: 0.1s; }
+        .stagger-2 { transition-delay: 0.2s; }
+        .stagger-3 { transition-delay: 0.3s; }
+        
+        .sparkle-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+            overflow: hidden;
+        }
+        
+        .sparkle {
+            position: absolute;
+            background-color: #FFC107;
+            border-radius: 50%;
+            opacity: 0;
+            animation: rise 4s linear infinite;
+        }
+
+        @keyframes rise {
+            0% {
+                opacity: 0;
+                transform: translateY(100vh) scale(0);
+            }
+            20% {
+                opacity: 0.6;
+                transform: translateY(80vh) scale(1);
+            }
+            80% {
+                opacity: 0.2;
+                transform: translateY(20vh) scale(0.5);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(0) scale(0);
+            }
+        }
+
+        /* Carousel Animation */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-250px * 7)); }
+        }
+        .slider {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+        .slider::before,
+        .slider::after {
+            content: "";
+            position: absolute;
+            width: 50px; /* Much smaller for mobile readability */
+            height: 100%;
+            z-index: 2;
+            pointer-events: none; /* Ensure it never blocks clicks */
+        }
+        @media (min-width: 768px) {
+            .slider::before,
+            .slider::after {
+                width: 200px; /* Beautiful wide fade for desktop */
+            }
+        }
+        .slider::before { left: 0; top: 0; background: linear-gradient(to right, rgba(252, 249, 242, 1) 0%, rgba(252, 249, 242, 0) 100%); }
+        .slider::after { right: 0; top: 0; background: linear-gradient(to left, rgba(252, 249, 242, 1) 0%, rgba(252, 249, 242, 0) 100%); }
+        .slide-track {
+            animation: scroll 40s linear infinite;
+            display: flex;
+            width: calc(250px * 14);
+        }
+        .slide {
+            width: 350px;
+            margin: 0 15px;
+        }
+
+        .pulse-glow {
+            animation: pulseGlow 3s infinite;
+        }
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 0 0 rgba(177, 32, 55, 0.4); }
+            70% { box-shadow: 0 0 0 20px rgba(177, 32, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(177, 32, 55, 0); }
+        }
+    </style>
+</head>
+<body class="w-full max-w-[100vw] bg-parchment text-on-surface font-body-md overflow-x-hidden relative min-h-screen">
+<div class="fixed inset-0 z-[-1] opacity-30 pointer-events-none">
+</div>
+<div class="sparkle-container" id="sparkles"></div>
+<header class="absolute top-0 left-0 right-0 z-50 bg-parchment/90 backdrop-blur-md shadow-sm transition-transform duration-300" id="main-nav">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-4">
+<a class="text-headline-md font-display-lg font-extrabold text-primary hover:text-primary-container transition-colors tracking-tight" href="#">
+<img alt="Deli Belly Logo" class="h-12 w-auto object-contain" src="assets/brand_logo/black-%20deli_belly.png"/>
+</a>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary-container transition-colors text-label-caps font-label-caps" href="menu.html">Menu</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors text-label-caps font-label-caps" href="#locations">Locations</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors text-label-caps font-label-caps" href="#about">About Us</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden md:flex items-center justify-center bg-transparent border-2 border-primary text-primary hover:bg-primary/5 transition-colors px-6 py-2 rounded-full text-label-caps font-label-caps" href="javascript:void(0)" onclick="openModal('book-modal')">Book a Table</a>
+<a class="flex items-center justify-center bg-primary text-on-primary hover:-translate-y-1 hover:shadow-lg transition-all px-6 py-2 rounded-full text-label-caps font-label-caps" href="javascript:void(0)" onclick="openModal('order-modal')">
+                    Order Online
+                </a>
+<button class="md:hidden flex items-center justify-center p-2 text-primary bg-primary/10 hover:bg-primary/20 rounded-full ml-2" id="hamburger-btn" onclick="toggleMobileMenu()"><span class="material-symbols-outlined">menu</span></button></div>
+</div>
+<div class="absolute left-0 right-0 top-20 bg-parchment z-40 hidden flex-col items-center py-8 gap-6 border-b-2 border-primary/20 spice-shadow transform -translate-y-2 opacity-0 transition-all duration-300 pointer-events-none origin-top" id="mobile-menu">
+<a class="text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors" href="menu.html" onclick="toggleMobileMenu()">Menu</a>
+<a class="text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors" href="#locations" onclick="toggleMobileMenu()">Locations</a>
+<a class="text-headline-sm font-display-lg text-clove-brown hover:text-primary transition-colors" href="#about" onclick="toggleMobileMenu()">About Us</a>
+<a class="text-headline-sm font-display-lg text-primary font-bold hover:text-clove-brown transition-colors" href="javascript:void(0)" onclick="toggleMobileMenu(); openModal('book-modal')">Book a Table</a>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+<div class="space-y-8 fade-up-element is-visible">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg font-extrabold text-clove-brown leading-tight">
+<span class="neon-glow text-primary">❤️ Dil Se</span>
+<span class="">Belly Tak</span>
+</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-lg fade-up-element stagger-2 is-visible">
+                        Experience a spice-market-meets-modernist journey right on your plate. Hearty, vibrant, and unapologetically delicious.
+                    </p>
+<div class="pt-4 fade-up-element stagger-3 is-visible">
+<a class="inline-flex items-center justify-center bg-primary text-on-primary hover:-translate-y-1 hover:shadow-lg transition-all px-8 py-4 rounded-full text-label-caps font-label-caps text-lg" href="menu.html">
+                            Explore Menu
+                            <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="relative flex justify-center fade-up-element stagger-1 is-visible">
+<div class="absolute inset-0 bg-turmeric/20 rounded-full blur-3xl scale-150 z-0"></div>
+<img alt="Deli Belly Mascot" class="relative z-10 w-full max-w-md object-contain float-anim" data-alt="A highly detailed illustration of a jolly, robust Indian man with a large black moustache, wearing a red shirt, making an 'OK' hand gesture, set against a vibrant yellow circular patterned background." src="assets/brand_logo/deli_belly%20-%20man%20logo%20with%20bg.png"/>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce fade-up-element stagger-3 is-visible">
+<span class="material-symbols-outlined text-primary text-4xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- A Feast for the Senses (Bento Grid) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop relative">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16 fade-up-element">
+<h2 class="text-headline-md font-display-lg text-clove-brown font-extrabold mb-4">A Feast for the Senses</h2>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">Curated ingredients, traditional recipes, and a modern twist that keeps you coming back for more.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[300px]">
+<!-- Bento Item 1 - Large Feature -->
+<div class="md:col-span-8 md:row-span-2 rounded-[2rem] overflow-hidden relative group fade-up-element spice-shadow">
+<div class="absolute inset-0 bg-clove-brown/40 group-hover:bg-clove-brown/20 transition-colors z-10"></div>
+<div class="absolute inset-0 bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-700" data-alt="A spectacular, overhead flat-lay shot of a lavish Indian feast. The table is dark and rustic, covered with various bowls of rich curries (butter chicken, palak paneer), a large platter of biryani rice with paneer, fresh naan bread in a basket, scattered spices, fresh mint leaves, and small bowls of chutneys. Warm, inviting lighting." style="background-image: url('../../m-t.jpg')"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<span class="inline-block bg-mint-chutney text-on-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">Signature Spread</span>
+<h3 class="text-display-lg-mobile font-display-lg-mobile text-parchment font-extrabold neon-glow">The Maharaja Thali</h3>
+<p class="text-parchment/90 mt-2 font-body-md max-w-md hidden md:block">A majestic assortment of our finest curries, freshly baked breads, and aromatic rice preparations.</p>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="md:col-span-4 md:row-span-1 rounded-[2rem] bg-surface-container-low p-8 flex flex-col justify-center relative overflow-hidden fade-up-element stagger-1 spice-shadow border border-outline-variant/30">
+<div class="absolute -right-10 -top-10 text-9xl text-turmeric/10 font-black">Spices</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">local_fire_department</span>
+<h3 class="text-headline-md font-display-lg text-clove-brown font-bold mb-2">Authentic Heat</h3>
+<p class="text-body-md text-on-surface-variant">Sourced directly from vibrant Indian spice markets to guarantee genuine flavor profiles.</p>
+</div>
+</div>
+<!-- Bento Item 3 -->
+<div class="md:col-span-4 md:row-span-1 rounded-[2rem] bg-primary-container p-8 flex flex-col justify-center text-on-primary relative overflow-hidden fade-up-element stagger-2 spice-shadow">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-turmeric text-4xl mb-4">local_shipping</span>
+<h3 class="text-headline-md font-display-lg font-bold mb-2">Hot Delivery</h3>
+<p class="text-on-primary/80 font-body-md mb-6">Enjoy the Deli Belly experience from the comfort of your own home.</p>
+<a class="inline-flex items-center text-sm font-bold uppercase tracking-wider hover:text-turmeric transition-colors" href="javascript:void(0)" onclick="openModal('order-modal')">
+                                Order Now <span class="material-symbols-outlined ml-1 text-sm">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Flavor of the Week (Interactive Spotlight) -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop relative overflow-hidden bg-clove-brown text-on-primary">
+<div class="absolute inset-0 bg-[url('https://lh3.googleusercontent.com/aida-public/AHRwD7k2Hk8J4t9tPqf_0aW8Fj_o2-27e1Uu6_hG3X0N7Z5R0f1M_HqW4oQpDqC-eQ')] bg-cover bg-center opacity-10 mix-blend-overlay"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-clove-brown via-clove-brown/80 to-transparent"></div>
+<div class="max-w-container-max mx-auto relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1 relative">
+<div class="absolute inset-0 bg-primary rounded-full blur-[100px] opacity-20 pulse-glow z-0"></div>
+<img alt="Butter Chicken Signature Dish" class="relative z-10 w-full max-w-lg object-cover rounded-full float-anim border-4 border-turmeric/30" src="assets/butter%20chicken.jpg"/>
+</div>
+<div class="order-1 md:order-2 space-y-6 fade-up-element">
+<span class="inline-flex items-center gap-2 text-turmeric font-label-caps uppercase tracking-widest text-sm bg-turmeric/10 px-4 py-2 rounded-full border border-turmeric/20">
+<span class="material-symbols-outlined text-[18px]">star</span> Flavor of the Week
+                </span>
+<h2 class="text-display-lg-mobile md:text-display-lg font-display-lg font-extrabold text-parchment leading-tight reveal-text">
+                    The Delhi<br/><span class="text-primary neon-glow">Butter Chicken</span>
+</h2>
+<p class="text-body-lg text-parchment/80 max-w-md">
+                    Rich, creamy, and undeniably majestic. Tender tandoori chicken simmered in a velvety tomato-fenugreek sauce, finished with a touch of fresh cream and toasted spices.
+                </p>
+<div class="flex items-center gap-6 pt-4">
+<span class="text-display-lg font-display-lg text-turmeric font-bold">₹340</span>
+<a class="bg-primary hover:bg-primary-container text-on-primary px-8 py-3 rounded-full font-label-caps uppercase transition-colors flex items-center gap-2" href="javascript:void(0)" onclick="openModal('order-modal')">Order now <span class="material-symbols-outlined ml-1">shopping_bag</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- The Spice Alchemist (Brand Story) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-parchment relative" id="about">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="md:w-1/2 fade-up-element">
+<h2 class="text-headline-md font-display-lg text-clove-brown font-extrabold mb-6 reveal-text">The Spice Alchemist</h2>
+<p class="text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                    Behind every unforgettable flavor is a story of tradition. Our founder, affectionately known as the "Spice Alchemist", travels across the vibrant markets of India to source the rarest, most aromatic ingredients. 
+                </p>
+<p class="text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                    It's not just about heat; it's about balance, joy, and the hearty feeling of a home-cooked feast. Every dish is a testament to the jolly spirit of Indian hospitality.
+                </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<div class="text-display-lg font-display-lg text-primary font-bold mb-1">15+</div>
+<div class="text-label-caps text-on-surface-variant uppercase tracking-wider">Years of Heritage</div>
+</div>
+<div>
+<div class="text-display-lg font-display-lg text-primary font-bold mb-1">40</div>
+<div class="text-label-caps text-on-surface-variant uppercase tracking-wider">Secret Spices</div>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 relative fade-up-element stagger-1">
+<div class="absolute inset-0 bg-secondary-container rounded-[3rem] -rotate-6 transform scale-105 opacity-20"></div>
+<img alt="The Spice Alchemist Mascot" class="relative z-10 w-full h-auto rounded-[3rem] object-cover spice-shadow" src="assets/brand_logo/deli_belly%20-%20man%20logo%20without%20bg.png"/>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"><div class="mt-16 bg-surface-container-low rounded-[2rem] p-8 md:p-12 spice-shadow border border-outline-variant/20 fade-up-element" id="restaurant-details"><h3 class="text-headline-sm font-display-lg text-clove-brown font-extrabold mb-8 text-center">About the restaurant</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10"><div class="flex flex-col items-center text-center p-6 bg-parchment rounded-xl"><span class="material-symbols-outlined text-primary text-3xl mb-2">payments</span><div class="text-label-caps uppercase text-on-surface-variant mb-1">Cost</div><div class="text-lg font-bold text-clove-brown">₹600 for two</div></div><div class="flex flex-col items-center text-center p-6 bg-parchment rounded-xl"><span class="material-symbols-outlined text-turmeric text-3xl mb-2">restaurant_menu</span><div class="text-label-caps uppercase text-on-surface-variant mb-1">Cuisines</div><div class="text-lg font-bold text-clove-brown">North Indian, Indo-Chinese</div></div></div><h4 class="text-lg font-bold text-clove-brown mb-6 font-display-lg text-center">Available Facilities</h4><div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Dinner</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Vegetarian only</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Vegetarian friendly</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Outdoor seating</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Lunch</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Stags allowed</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Indoor seating</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Kid friendly</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Takeaway available</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Less noisy</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Family friendly</span></div><div class="flex items-center gap-2 text-on-surface-variant text-sm font-medium"><span class="material-symbols-outlined text-mint-chutney text-[18px]">check_circle</span><span>Bar seating</span></div></div></div></div></section>
+<!-- Spiced Stories (Testimonials) -->
+<section class="py-24 bg-surface-container-low overflow-hidden relative">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-12 fade-up-element text-center">
+<h2 class="text-headline-md font-display-lg text-clove-brown font-extrabold mb-4">Spiced Stories</h2>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">Hear what our jolly patrons have to say.</p>
+</div>
+<div class="slider fade-up-element stagger-1">
+<div class="slide-track">
+<!-- Testimonial 1 -->
+<div class="slide bg-parchment p-8 rounded-3xl spice-shadow border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4 opacity-50 block">format_quote</span>
+<p class="text-body-md text-on-surface-variant italic mb-6">"The Chaap Butter Masala is hands down the best in Pune! It has that authentic Delhi touch. The garlic naan was super soft and buttery. Highly recommended!"</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-tertiary-fixed rounded-full flex items-center justify-center text-clove-brown font-bold font-display-lg">R</div>
+<div>
+<h4 class="font-bold text-clove-brown">Rahul Deshmukh</h4>
+<p class="text-xs text-on-surface-variant">Local Guide</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="slide bg-clove-brown text-on-primary p-8 rounded-3xl spice-shadow flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-turmeric text-4xl mb-4 opacity-50 block">format_quote</span>
+<p class="text-body-md text-on-primary/90 italic mb-6">"Deli Belly is my absolute favorite for family dinners. Their Chole Bhature and Lassi combo instantly transported me back to the streets of Amritsar. Pure joy on a plate!"</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-turmeric rounded-full flex items-center justify-center text-clove-brown font-bold font-display-lg">S</div>
+<div>
+<h4 class="font-bold text-parchment">Sneha Sharma</h4>
+<p class="text-xs text-parchment/60">Regular Customer</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="slide bg-parchment p-8 rounded-3xl spice-shadow border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4 opacity-50 block">format_quote</span>
+<p class="text-body-md text-on-surface-variant italic mb-6">"Fast delivery and the food always arrives piping hot. The Paneer Tikka Biryani was loaded with flavor, and the Desi Ghee Jalebi is a must-have for dessert."</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center text-primary font-bold font-display-lg">A</div>
+<div>
+<h4 class="font-bold text-clove-brown">Aditya Kulkarni</h4>
+<p class="text-xs text-on-surface-variant">Food Blogger</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 4 -->
+<div class="slide bg-parchment p-8 rounded-3xl spice-shadow border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4 opacity-50 block">format_quote</span>
+<p class="text-body-md text-on-surface-variant italic mb-6">"Finally found a place in Nigdi that does proper North Indian food! The Dal Makhani was creamy and rich. A great experience from start to finish."</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center text-clove-brown font-bold font-display-lg">P</div>
+<div>
+<h4 class="font-bold text-clove-brown">Pooja Patil</h4>
+<p class="text-xs text-on-surface-variant">Spice Enthusiast</p>
+</div>
+</div>
+</div>
+<!-- Duplicates for seamless looping -->
+<div class="slide bg-parchment p-8 rounded-3xl spice-shadow border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4 opacity-50 block">format_quote</span>
+<p class="text-body-md text-on-surface-variant italic mb-6">"The Chaap Butter Masala is hands down the best in Pune! It has that authentic Delhi touch. The garlic naan was super soft and buttery. Highly recommended!"</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-tertiary-fixed rounded-full flex items-center justify-center text-clove-brown font-bold font-display-lg">R</div>
+<div>
+<h4 class="font-bold text-clove-brown">Rahul Deshmukh</h4>
+<p class="text-xs text-on-surface-variant">Local Guide</p>
+</div>
+</div>
+</div>
+<div class="slide bg-clove-brown text-on-primary p-8 rounded-3xl spice-shadow flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-turmeric text-4xl mb-4 opacity-50 block">format_quote</span>
+<p class="text-body-md text-on-primary/90 italic mb-6">"Deli Belly is my absolute favorite for family dinners. Their Chole Bhature and Lassi combo instantly transported me back to the streets of Amritsar. Pure joy on a plate!"</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-turmeric rounded-full flex items-center justify-center text-clove-brown font-bold font-display-lg">S</div>
+<div>
+<h4 class="font-bold text-parchment">Sneha Sharma</h4>
+<p class="text-xs text-parchment/60">Regular Customer</p>
+</div>
+</div>
+</div>
+<div class="slide bg-parchment p-8 rounded-3xl spice-shadow border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4 opacity-50 block">format_quote</span>
+<p class="text-body-md text-on-surface-variant italic mb-6">"Fast delivery and the food always arrives piping hot. The Paneer Tikka Biryani was loaded with flavor, and the Desi Ghee Jalebi is a must-have for dessert."</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center text-primary font-bold font-display-lg">A</div>
+<div>
+<h4 class="font-bold text-clove-brown">Aditya Kulkarni</h4>
+<p class="text-xs text-on-surface-variant">Food Blogger</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Jolly Vibes Only (Social Feed) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-parchment relative">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-12 fade-up-element">
+<h2 class="text-headline-md font-display-lg text-clove-brown font-extrabold mb-4">Jolly Vibes Only</h2>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">Follow our spice-filled journey on Instagram <a class="text-primary hover:underline font-bold" href="https://www.instagram.com/delibelly_india" target="_blank">@DeliBelly_india</a></p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Feed Item 1 -->
+<div class="aspect-square rounded-2xl overflow-hidden relative group cursor-pointer fade-up-element">
+<div class="absolute inset-0 bg-clove-brown/40 opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-parchment text-4xl scale-50 group-hover:scale-100 transition-transform">favorite</span>
+</div>
+<img alt="Samosas" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Cuug_HwMQYSwykEW9wwcMYdk4kba2XJYJLg3j7YaZ-JlKWNd2PpgDjilWrFNCXoVW0Uka0Dt2Y1hvw-J7ykBCPs6bFNK6_T-Ff0oz3ZPXp1JEUhklY-NrdG8fIHF5ervpRUE3DQ7B3am2dChsF_JS13hpGOI_or1r21ZkysxVHd3b-xEYilmheVgrtbqvnLkrrM_XWyCcHNXuKAp4sXUFWEv5Nm6OJrPCg6tZ91uujyk3JtoLW4ZgQ"/>
+</div>
+<!-- Feed Item 2 -->
+<div class="aspect-square rounded-2xl overflow-hidden relative group cursor-pointer fade-up-element stagger-1">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-parchment text-4xl scale-50 group-hover:scale-100 transition-transform">favorite</span>
+</div>
+<img alt="Naan Bread" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhv5bYieGgP0QFirD7rmOF5gV0aRxDSkpSka02iiMMunD1Xd6OCqHXDAkJaEXWJcz_YHb-BiPxO1GeM65KFtk13OoHXIjE0lt7GcfPCpKSZdBUFgUYm7dJLkyaQ0vsTZ4JHfTznvwpskk3DndOIv-QHzYXl9N5S8s9prwioypjFLaXJWEL06Da5kWExSZjB1czX_vKbNs-urwTFpveLZ8ErskAKKszCcJ3-4F_CUxLckf7fs7FzwsYRw"/>
+</div>
+<!-- Feed Item 3 -->
+<div class="aspect-square rounded-2xl overflow-hidden relative group cursor-pointer fade-up-element stagger-2">
+<div class="absolute inset-0 bg-turmeric/40 opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-clove-brown text-4xl scale-50 group-hover:scale-100 transition-transform">favorite</span>
+</div>
+<img alt="Biryani" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAodIN_oI9yzYtrrz9REt8Zfmn9gBFmI2vC_lXtzjFv9YA_F6x113odNKEl3r2XgbMVXDDnG5FFU2H5hxkPqDjjw1LugF3spwgFr9HeMZX57ndYYzt3eWpvSoe8JVsnYiER08CTepTQquF_GeCa88Lh53M8quL9C04Dh60XI0MZAe9CTrDQqK-m4VU4tGgNmFKyrRPVqPUt0xaqNm7Ef9tFG_NAWi_F2Ie14uThG6A8HtdIIhDSgHxiA"/>
+</div>
+<!-- Feed Item 4 -->
+<div class="aspect-square rounded-2xl overflow-hidden relative group cursor-pointer fade-up-element stagger-3">
+<div class="absolute inset-0 bg-clove-brown/40 opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-parchment text-4xl scale-50 group-hover:scale-100 transition-transform">favorite</span>
+</div>
+<img alt="Spices" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Miu4xaYfqe69KB31fElzLhB9sfF0V5J_BEWNdQBItUdxkfv8_78oW5_J-_QDEqugiy1klxQAVdJ3gdbvm42o_A0Fymhjd4zUo-octJYRLUHUIYa4tMeIhGBjmm1wgNEItK9mwi0ILSqeyJSSCZNJD4GJZBBcrp-_-DBPL3_Zdrqr1G5rHX3HNY2MiI8yOPE9DrzEsY_brbqHa-7-KuSv9nCHZcyfTUNuqQMKP7tLvvfa8UFwHlRk2A"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Locations Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low rounded-[3rem] mx-margin-mobile md:mx-margin-desktop mb-24 relative overflow-hidden" id="locations">
+<!-- Subtle texture overlay -->
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: radial-gradient(#3E2723 1px, transparent 1px); background-size: 20px 20px;"></div>
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 fade-up-element">
+<div>
+<h2 class="text-headline-md font-display-lg text-clove-brown font-extrabold mb-2">Find Your Nearest Fix</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Four distinct locations, one jolly flavor.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"><div class="bg-parchment rounded-2xl p-6 spice-shadow hover:-translate-y-2 transition-transform duration-300 group fade-up-element cursor-pointer border border-transparent hover:border-primary/20"><div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors"><span class="material-symbols-outlined text-clove-brown group-hover:text-primary transition-colors">location_on</span></div><h3 class="text-lg font-bold text-clove-brown mb-1 font-display-lg"><a class="hover:text-primary transition-colors hover:underline" href="https://maps.app.goo.gl/cbwxFaX4KKhv8rwE6" target="_blank">Nigdi, Pune</a></h3><p class="text-sm text-on-surface-variant font-bold mb-4">₹600 for two</p></div><div class="bg-parchment rounded-2xl p-6 spice-shadow hover:-translate-y-2 transition-transform duration-300 group fade-up-element cursor-pointer border border-transparent hover:border-primary/20"><div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors"><span class="material-symbols-outlined text-clove-brown group-hover:text-primary transition-colors">location_on</span></div><h3 class="text-lg font-bold text-clove-brown mb-1 font-display-lg">Nigdi, Pune</h3><p class="text-sm text-on-surface-variant font-bold mb-4">₹450 for two</p></div><div class="bg-parchment rounded-2xl p-6 spice-shadow hover:-translate-y-2 transition-transform duration-300 group fade-up-element cursor-pointer border border-transparent hover:border-primary/20"><div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors"><span class="material-symbols-outlined text-clove-brown group-hover:text-primary transition-colors">location_on</span></div><h3 class="text-lg font-bold text-clove-brown mb-1 font-display-lg">Wakad, Pune</h3><p class="text-sm text-on-surface-variant font-bold mb-4">₹300 for two</p></div><div class="bg-parchment rounded-2xl p-6 spice-shadow hover:-translate-y-2 transition-transform duration-300 group fade-up-element cursor-pointer border border-transparent hover:border-primary/20"><div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors"><span class="material-symbols-outlined text-clove-brown group-hover:text-primary transition-colors">location_on</span></div><h3 class="text-lg font-bold text-clove-brown mb-1 font-display-lg">Balewadi, Pune</h3><p class="text-sm text-on-surface-variant font-bold mb-4">₹300 for two</p></div></div>
+</div>
+</section>
+</main>
+<!-- Footer Component from JSON -->
+<footer class="bg-clove-brown dark:bg-surface-container-lowest w-full py-12 px-margin-mobile md:px-margin-desktop flat text-on-primary dark:text-on-surface fade-up-element mt-auto">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter items-center">
+<div class="text-headline-md font-display-lg text-parchment font-extrabold"><img alt="Deli Belly Logo" class="h-16 w-auto object-contain bg-parchment/80 rounded-lg p-2" src="assets/brand_logo/black-%20deli_belly.png"/></div>
+<nav class="flex flex-wrap gap-6 justify-center md:justify-start">
+<a class="text-parchment/80 hover:text-turmeric transition-colors text-label-caps font-label-caps uppercase" href="menu.html">Menu</a>
+<a class="text-parchment/80 hover:text-turmeric transition-colors text-label-caps font-label-caps uppercase" href="https://www.instagram.com/delibelly_india" target="_blank">Instagram</a>
+<span class="text-parchment/80 text-label-caps font-label-caps uppercase flex items-center gap-2">Contact: <a class="hover:text-turmeric transition-colors" href="tel:+918956928081">+918956928081</a> | <a class="hover:text-turmeric transition-colors" href="tel:+918956928087">+918956928087</a></span>
+</nav>
+<div class="text-body-md font-body-md text-parchment/60 md:text-right text-sm">
+                © 2024 Deli Belly. ❤️ Dil Se Belly Tak.
+            </div>
+</div>
+</footer>
+<script>
+        // Intersection Observer for scroll animations
+        document.addEventListener("DOMContentLoaded", () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        // Optional: stop observing once animated
+                        // observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-up-element:not(.is-visible), .reveal-text:not(.is-visible)');
+            fadeElements.forEach(el => observer.observe(el));
+
+            // Sparkle Particle System
+            function createSparkle() {
+                const container = document.getElementById('sparkles');
+                if(!container) return;
+                
+                const sparkle = document.createElement('div');
+                sparkle.classList.add('sparkle');
+                
+                // Randomize properties
+                const size = Math.random() * 4 + 2; // 2px to 6px
+                const left = Math.random() * 100; // 0% to 100%
+                const duration = Math.random() * 3 + 3; // 3s to 6s
+                const delay = Math.random() * 5;
+                
+                sparkle.style.width = `${size}px`;
+                sparkle.style.height = `${size}px`;
+                sparkle.style.left = `${left}%`;
+                sparkle.style.animationDuration = `${duration}s`;
+                sparkle.style.animationDelay = `${delay}s`;
+                
+                // Colors inspired by heat/spice
+                const colors = ['#FFC107', '#b12037', '#ffba20'];
+                sparkle.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                
+                container.appendChild(sparkle);
+                
+                // Clean up
+                setTimeout(() => {
+                    sparkle.remove();
+                }, (duration + delay) * 1000);
+            }
+
+            // Create initial batch
+            for(let i=0; i<30; i++) {
+                setTimeout(createSparkle, Math.random() * 2000);
+            }
+            
+            // Continue creating
+            setInterval(createSparkle, 300);
+        });
+    </script>
+<!-- Order Modal -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center bg-clove-brown/80 backdrop-blur-sm transition-all duration-300 opacity-0 pointer-events-none" id="order-modal">
+<div class="bg-parchment rounded-3xl p-8 w-[90%] max-w-sm spice-shadow relative transform scale-95 transition-transform duration-300">
+<button class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant/50 text-on-surface-variant hover:bg-surface-variant hover:text-clove-brown transition-colors" onclick="closeModal('order-modal')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<h3 class="text-headline-sm font-display-lg text-clove-brown font-extrabold mb-2 text-center">Order Online</h3>
+<p class="text-body-sm text-on-surface-variant text-center mb-8">Choose your preferred delivery partner.</p>
+<div class="flex flex-col gap-4">
+<a class="w-full bg-[#cb202d] text-white py-4 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#a61723] hover:-translate-y-1 transition-all spice-shadow" href="https://www.zomato.com/pune/deli-belly-1-nigdi/order" target="_blank">
+<span class="text-lg">Zomato</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="w-full bg-[#fc8019] text-white py-4 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#e06a12] hover:-translate-y-1 transition-all spice-shadow" href="https://www.swiggy.com/city/pune/deli-belly-sector-27-nigdi-rest373605" target="_blank">
+<span class="text-lg">Swiggy</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Book Table Modal -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center bg-clove-brown/80 backdrop-blur-sm transition-all duration-300 opacity-0 pointer-events-none" id="book-modal">
+<div class="bg-parchment rounded-3xl p-8 w-[90%] max-w-sm spice-shadow relative transform scale-95 transition-transform duration-300">
+<button class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant/50 text-on-surface-variant hover:bg-surface-variant hover:text-clove-brown transition-colors" onclick="closeModal('book-modal')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<h3 class="text-headline-sm font-display-lg text-clove-brown font-extrabold mb-2 text-center">Book a Table</h3>
+<p class="text-body-sm text-on-surface-variant text-center mb-8">Reserve your spot through these platforms.</p>
+<div class="flex flex-col gap-4">
+<a class="w-full bg-[#cb202d] text-white py-3 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#a61723] hover:-translate-y-1 transition-all spice-shadow" href="https://www.zomato.com/pune/deli-belly-1-nigdi/book" target="_blank">
+<span class="text-md">Zomato</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<a class="w-full bg-[#111111] text-white py-3 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#333333] hover:-translate-y-1 transition-all spice-shadow" href="https://www.district.in/dining/pune/deli-belly-1-nigdi" target="_blank">
+<span class="text-md">District</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<a class="w-full bg-[#fc8019] text-white py-3 px-6 rounded-2xl font-bold flex items-center justify-between hover:bg-[#e06a12] hover:-translate-y-1 transition-all spice-shadow" href="https://www.swiggy.com/restaurants/pune/nigdi/deli-belly-373605/dineout" target="_blank">
+<span class="text-md">Swiggy</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<script>
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                // Small delay to allow display:flex to apply before transitioning opacity
+                setTimeout(() => {
+                    modal.classList.remove('opacity-0', 'pointer-events-none');
+                    modal.children[0].classList.remove('scale-95');
+                    modal.children[0].classList.add('scale-100');
+                }, 10);
+                document.body.style.overflow = 'hidden'; // Prevent background scrolling
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('opacity-0', 'pointer-events-none');
+                modal.children[0].classList.remove('scale-100');
+                modal.children[0].classList.add('scale-95');
+                setTimeout(() => {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }, 300); // match transition duration
+                document.body.style.overflow = '';
+            }
+        }
+        
+        // Close modal when clicking outside the content box
+        document.addEventListener('click', function(event) {
+            ['order-modal', 'book-modal'].forEach(id => {
+                const modal = document.getElementById(id);
+                if (modal && !modal.classList.contains('hidden')) {
+                    if (event.target === modal) {
+                        closeModal(id);
+                    }
+                }
+            });
+        });
+    </script>
+<script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) {
+                if (menu.classList.contains('hidden')) {
+                    menu.classList.remove('hidden');
+                    menu.classList.add('flex');
+                    setTimeout(() => {
+                        menu.classList.remove('opacity-0', '-translate-y-2', 'pointer-events-none');
+                        menu.classList.add('opacity-100', 'translate-y-0');
+                    }, 10);
+                } else {
+                    menu.classList.remove('opacity-100', 'translate-y-0');
+                    menu.classList.add('opacity-0', '-translate-y-2', 'pointer-events-none');
+                    setTimeout(() => {
+                        menu.classList.add('hidden');
+                        menu.classList.remove('flex');
+                    }, 300);
+                }
+            }
+        }
+    </script>
+
+
+<div>
+<h4 class="text-headline-sm font-display-lg text-clove-brown font-bold mb-1" id="toast-title">Welcome!</h4>
+<p class="text-body-sm text-on-surface-variant font-medium leading-tight" id="toast-message">We're glad to have you here.</p>
+</div>
+<button class="absolute top-1/2 -translate-y-1/2 right-3 w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant/50 hover:bg-primary/20 text-on-surface-variant transition-colors pointer-events-auto" onclick="closeWelcomeToast()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+
+
+
+    <!-- Welcome Modal -->
+    <div id="welcome-modal" class="fixed inset-0 z-[200] hidden items-center justify-center bg-clove-brown/80 backdrop-blur-sm transition-all duration-300 opacity-0 pointer-events-none">
+        <div class="bg-parchment rounded-[2rem] p-10 w-[90%] max-w-md spice-shadow relative transform scale-95 transition-transform duration-300 text-center flex flex-col items-center">
+            <button onclick="closeWelcomeModal()" class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center rounded-full bg-surface-variant/50 hover:bg-primary/20 text-on-surface-variant transition-colors">
+                <span class="material-symbols-outlined text-[24px]">close</span>
+            </button>
+            <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                <span class="material-symbols-outlined text-primary text-[40px]">waving_hand</span>
+            </div>
+            <h3 id="modal-title" class="text-display-sm font-display-lg text-clove-brown font-extrabold mb-4">Welcome!</h3>
+            <p id="modal-message" class="text-body-lg text-on-surface-variant font-medium mb-8">We're glad to have you here.</p>
+            <button onclick="closeWelcomeModal()" class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold hover:-translate-y-1 hover:shadow-lg transition-all text-label-caps uppercase">Continue to Site</button>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('welcome-modal');
+            const title = document.getElementById('modal-title');
+            const message = document.getElementById('modal-message');
+            
+            if (modal && title && message) {
+                const lastVisit = localStorage.getItem('deliBellyLastVisit');
+                const now = Date.now();
+                const twoDaysInMs = 2 * 24 * 60 * 60 * 1000;
+                
+                let shouldShowModal = false;
+                
+                if (!lastVisit) {
+                    // First time visitor
+                    title.textContent = "Welcome to Deli Belly!";
+                    message.innerHTML = "Experience the authentic flavors of North India.<br>❤️ Dil Se Belly Tak";
+                    localStorage.setItem('deliBellyLastVisit', now.toString());
+                    shouldShowModal = true;
+                } else if (now - parseInt(lastVisit) > twoDaysInMs) {
+                    // Returning visitor after 2 days
+                    title.textContent = "Welcome Back!";
+                    message.textContent = "Ready for another unforgettable meal? We've missed you!";
+                    localStorage.setItem('deliBellyLastVisit', now.toString());
+                    shouldShowModal = true;
+                }
+                
+                if (shouldShowModal) {
+                    // Show modal gracefully after a short delay
+                    setTimeout(() => {
+                        modal.classList.remove('hidden');
+                        modal.classList.add('flex');
+                        setTimeout(() => {
+                            modal.classList.remove('opacity-0', 'pointer-events-none');
+                            modal.children[0].classList.remove('scale-95');
+                            modal.children[0].classList.add('scale-100');
+                            document.body.style.overflow = 'hidden';
+                        }, 10);
+                    }, 800);
+                }
+            }
+        });
+
+        function closeWelcomeModal() {
+            const modal = document.getElementById('welcome-modal');
+            if (modal) {
+                modal.classList.add('opacity-0', 'pointer-events-none');
+                modal.children[0].classList.remove('scale-100');
+                modal.children[0].classList.add('scale-95');
+                setTimeout(() => {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                    document.body.style.overflow = '';
+                }, 300);
+            }
+        }
+    </script>
+    </body>
+    </html>
